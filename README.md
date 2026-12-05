@@ -2,7 +2,7 @@
 
 # Python + Django + Postgres + Neon + Models + Render
 
-Last updated: 22-05-2026
+Last updated: 02-12-2026
 
 ## Demo at Render
 
